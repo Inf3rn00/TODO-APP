@@ -28,7 +28,7 @@ const addTodo = () => {
   li.innerHTML = `
   
     <span class="todo-text">${todoValue}</span>
-    <img src="" class="trash-can" alt="Delete">
+    <p class="trash-can">Delete</p>
   
 `;
 
