@@ -28,7 +28,7 @@ const addTodo = () => {
   li.innerHTML = `
   
     <span class="todo-text">${todoValue}</span>
-    <img src="/Quiz App/Arsenal_FC.svg" class="trash-can" alt="Delete">
+    <img src="" class="trash-can" alt="Delete">
   
 `;
 
